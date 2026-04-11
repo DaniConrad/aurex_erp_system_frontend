@@ -1,0 +1,114 @@
+.app-shell {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+}
+
+.status-card {
+  width: min(720px, 100%);
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  background: var(--social-bg);
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+}
+
+.description {
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.primary-button {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 10px;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.status-badge {
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+}
+
+.status-badge.success {
+  color: #0f766e;
+}
+
+.status-badge.error {
+  color: #b91c1c;
+}
+
+.response-panel {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.message-box,
+.error-box {
+  margin-top: 12px;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: var(--code-bg);
+}
+
+.response-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.response-grid div {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.response-grid span {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.response-grid strong {
+  color: var(--text-h);
+}
+
+@media (max-width: 640px) {
+  .status-card {
+    padding: 20px;
+  }
+
+  .response-grid {
+    grid-template-columns: 1fr;
+  }
+}
